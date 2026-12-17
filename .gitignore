@@ -1,0 +1,7 @@
+__pycache__/
+.ruff_cache/
+.venv/
+panels/
+*.pyc
+*.log
+.DS_Store
